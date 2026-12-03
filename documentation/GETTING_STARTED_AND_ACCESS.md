@@ -13,7 +13,7 @@ Before logging into the Sandbox for the first time, complete the following onboa
 
 1. **Request a Project & Account:** Email **sandbox.helpdesk@noaa.gov** and submit the [**Sandbox Google Project Request Form**](https://docs.google.com/forms/d/e/1FAIpQLSdZl1KUguRw5uPFFBuunLSXmX2a9Qeggp3dtF6OGBuvISL1PQ/viewform?usp=sharing&ouid=109662180604206654495). The outreach team will follow up to discuss your project requirements and provision your accounts.
 2. **Track Onboarding Status:** Monitor the status of your user account and head node provisioning on the [**NOS Sandbox User Onboarding Status Dashboard**](https://datastudio.google.com/reporting/7dc4820c-fcab-49e5-a072-235e5d97754a).
-3. **Network & IP Allowlisting (External / Non-NOAA Users):** To reach the Nebari portal (`https://coastalsandbox.nos.noaa.gov`), you must connect from a NOAA network, the NOAA VPN, or an allowlisted IP address. If you are an external partner, email your public IP address (or organizational network CIDR range from your IT administrator) to **sandbox.helpdesk@noaa.gov**.
+3. **Network & IP Allowlisting (External / Non-NOAA Users):** If your desire is to leverage the Nebari portal (`https://coastalsandbox.nos.noaa.gov`) for cloud compute, you must connect from a NOAA network, the NOAA VPN, or an allowlisted IP address. If you are an external partner, email your public IP address (or organizational network CIDR range from your IT administrator) to **sandbox.helpdesk@noaa.gov**.
 
 ---
 
